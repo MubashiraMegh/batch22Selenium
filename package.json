@@ -1,0 +1,13 @@
+{
+  "name": "selelium",
+  "version": "1.0.0",
+  "description": "This is my first selenium practice project and it is developing by js",
+  "license": "ISC",
+  "author": "Mubashira Megh",
+  "type": "module",
+  "main": "index.js",
+  
+  "scripts": {
+    "test": "node index.js"
+  }
+}
